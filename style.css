@@ -1,0 +1,57 @@
+body {
+    background-color: black;
+}
+
+.container {
+    display: flex;
+    gap: 10px;
+    /* row-gap: 10px;
+    column-gap: 50px; */
+height: 600px;
+/* flex-flow: column wrap; */
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+background-color: blueviolet;
+
+}
+
+.item {
+    width: 200px;
+    height: 200px;
+    background-color: cornflowerblue;
+}
+
+.item-3 {
+  /* align-self: flex-end; 
+  flex-basis: 20px; */
+}
+
+
+/* observações
+para centralizar uma div:
+justify-content: center; (centraliza horizontalmente, na linha)
+align-items: center; (centraliza os elementos (divs) ao meio) 
+essas propriedades só funcionam com display-flex, e devem sempre
+ser aplicadas no elemento pai, caso queira alterar
+a posição para que não fique um do lado do outro, use flex-direction: ;
+
+propriedades:
+
+flex-wrap: wrap; usado quando se tem varios elementos e quer manter seu tamanho
+estabelecido, ele os ajusta de acordo com o espaço na tela, passando para baixo
+quando não se cabe mais na mesma linha
+
+flex-flow: column wrap; define a posição e ajusta os elementos de acordo com o espaço
+na tela
+
+row-gap: ; define o espaçamento horizontal
+column-gap: ; define o espaçamento vertical entre o s elementos
+gap: px px; faz os dois, sendo o primeiro horizontal e o segundo vertical
+
+flex-grow: ; determina o espaçamento de um elemento, de acordo com o espaço disponivel no container
+flex-basis: ; determina o tamanho especifico de um elemento com unidade de medida, px, rem, % e etc
+
+align-self: ; determina o alinhamento de um elemento especifico, center, flex-end e etc
+*/
+
